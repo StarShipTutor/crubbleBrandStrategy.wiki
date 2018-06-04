@@ -1,6 +1,6 @@
 # Welcome to the crubbleHUB
 
-## Crubble World Wide is managing four brands 
+## Crubble World Wide is managing four internet brands 
 
 * Healthy Northwest
 
