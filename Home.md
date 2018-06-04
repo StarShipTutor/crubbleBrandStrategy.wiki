@@ -4,7 +4,7 @@
 
 * Healthy Northwest  ( Wiki -- Blog )
 
-* The Lunar Initiatives  ( Wiki -- Blog )
+* The Lunar Initiatives  ( [Wiki](https://github.com/crubble/LunarInitiatives/wiki) -- Blog )
 
 * Settling Saturn  ( Wiki -- Blog )
 
