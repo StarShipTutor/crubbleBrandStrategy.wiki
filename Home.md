@@ -2,11 +2,10 @@
 
 ## Crubble World Wide is managing four internet brands 
 
-* Healthy Northwest
+* Healthy Northwest  ( Wiki -- Blog )
 
-* The Lunar Initiatives
+* The Lunar Initiatives  ( Wiki -- Blog )
 
-* Settling Saturn
+* Settling Saturn  ( Wiki -- Blog )
 
-* Cathedrals among the Stars
-
+* Cathedrals among the Stars  ( Wiki -- Blog )
