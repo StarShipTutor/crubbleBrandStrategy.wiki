@@ -2,11 +2,11 @@ Welcome to the crubbleHUB wiki!
 
 Crubble World Wide is managing four brands 
 
-   -- Healthy Northwest
+*    -- Healthy Northwest
 
-   -- The Lunar Initiatives
+*    -- The Lunar Initiatives
 
-   -- Settling Saturn
+*    -- Settling Saturn
 
-   -- Cathedrals among the Stars
+*    -- Cathedrals among the Stars
 
