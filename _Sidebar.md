@@ -4,6 +4,6 @@
 
 * [**The Lunar Initiatives**](https://github.com/crubble/LunarInitiatives/wiki)
 
-* **Settling Saturn**  ( Wiki -- Blog -- Facebook )
+* **Settling Saturn** 
 
-* **Cathedrals among the Stars**  ( Wiki -- Blog -- Facebook )
+* **Cathedrals among the Stars** 
