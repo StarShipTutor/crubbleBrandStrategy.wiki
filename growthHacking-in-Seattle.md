@@ -4,10 +4,9 @@ This branch of the crubbleHub Wiki collects my research into growth hacking as a
 
 The sections are 
 
-* Books
+* [Books](https://github.com/crubble/crubbleHUB/wiki/Growth-Hacker-Books)
 * Thought Leaders
 * North West Companies
 * National Companies
-
 
 
