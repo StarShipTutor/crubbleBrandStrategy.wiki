@@ -10,6 +10,6 @@ Our hyperBrands are ::
 
 * **The Lunar Initiatives**  ( [crubbleHub](https://github.com/crubble/crubbleHUB/wiki/The-Lunar-Initiatives) -- [wikiHome](https://github.com/crubble/LunarInitiatives/wiki) -- [Blog](https://lunarinitiatives.wordpress.com/the-lunar-initiatives/) -- [Facebook](https://www.facebook.com/HackTheMoon))
 
-* **Settling Saturn**  ( crubbleHub -- wikiHome -- Blog -- Facebook )
+* **Settling Saturn**  ( [crubbleHub](https://github.com/crubble/crubbleHUB/wiki/Settling-Saturn) -- wikiHome -- Blog -- Facebook )
 
 * **Cathedrals among the Stars**  ( crubbleHub -- wikiHome -- Blog -- Facebook )
