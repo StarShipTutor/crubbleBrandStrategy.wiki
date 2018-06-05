@@ -2,7 +2,7 @@
 
 ## Crubble World Wide is growthHacking in Seattle
 
-* **growthHacking in Seattle**  ( crubbleHub -- Wiki  )
+* **growthHacking in Seattle**  ( [crubbleHub](https://github.com/crubble/crubbleHUB/wiki/GrowthHacking-in-Seattle) -- Wiki  )
 
 Our HyperBrands are ::
 
