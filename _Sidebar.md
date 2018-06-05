@@ -8,4 +8,4 @@
 
 * [**Settling Saturn**](https://github.com/crubble/crubbleHUB/wiki/Settling-Saturn)
 
-* [**Cathedrals among the Stars**](https://github.com/crubble/crubbleHUB/wiki/The-Lunar-Initiatives)
+* [**Cathedrals among the Stars**](https://github.com/crubble/crubbleHUB/wiki/Cathedrals-Among-The-Stars)
