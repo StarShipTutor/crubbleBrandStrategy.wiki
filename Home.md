@@ -1,13 +1,15 @@
 # Welcome to the crubbleHUB
 
-## Crubble World Wide is managing internet brands 
+## Crubble World Wide is Growth Hacking in Seattle
 
-* **GrowthHacking in Seattle**  ( Wiki -- Blog -- Facebook )
+* **GrowthHacking in Seattle**  ( crubbleHub -- Wiki  )
 
-* **Healthy Northwest**  ( Wiki -- Blog -- Facebook )
+Our HyperBrands are ::
 
-* **The Lunar Initiatives**  ( [Wiki](https://github.com/crubble/LunarInitiatives/wiki) -- [Blog](https://lunarinitiatives.wordpress.com/the-lunar-initiatives/) -- [Facebook](https://www.facebook.com/HackTheMoon))
+* **Healthy Northwest**  ( crubbleHub -- Wiki -- Blog -- Facebook )
 
-* **Settling Saturn**  ( Wiki -- Blog -- Facebook )
+* **The Lunar Initiatives**  ( crubbleHub -- [Wiki](https://github.com/crubble/LunarInitiatives/wiki) -- [Blog](https://lunarinitiatives.wordpress.com/the-lunar-initiatives/) -- [Facebook](https://www.facebook.com/HackTheMoon))
 
-* **Cathedrals among the Stars**  ( Wiki -- Blog -- Facebook )
+* **Settling Saturn**  ( crubbleHub -- Wiki -- Blog -- Facebook )
+
+* **Cathedrals among the Stars**  ( crubbleHub -- Wiki -- Blog -- Facebook )
