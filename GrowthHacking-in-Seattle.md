@@ -1,1 +1,0 @@
-# GrowthHacking in Seattle
