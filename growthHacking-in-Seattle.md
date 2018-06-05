@@ -6,10 +6,8 @@ The sections are
 
 * Books
 * Thought Leaders
-
-## North West Companies
-
-## National Companies
+* North West Companies
+* National Companies
 
 
 
