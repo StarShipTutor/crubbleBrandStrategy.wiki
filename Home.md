@@ -4,7 +4,7 @@
 
 * **growthHacking in Seattle**  ( [crubbleHub](https://github.com/crubble/crubbleHUB/wiki/GrowthHacking-in-Seattle) -- wikiHome  )
 
-Our HyperBrands are ::
+Our hyperBrands are ::
 
 * **Healthy Northwest**  ( crubbleHub -- wikiHome -- Blog -- Facebook )
 
