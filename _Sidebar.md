@@ -1,6 +1,6 @@
 ## [Crubble World Wide](https://github.com/crubble/crubbleHUB/wiki)
 
-* [**GrowthHacking in Seattle**](https://github.com/crubble/crubbleHUB/wiki/GrowthHacking-in-Seattle)
+* [**growthHacking in Seattle**](https://github.com/crubble/crubbleHUB/wiki/GrowthHacking-in-Seattle)
 
 * [**Healthy Northwest**](https://github.com/crubble/crubbleHUB/wiki/Healthy-Northwest)
 
