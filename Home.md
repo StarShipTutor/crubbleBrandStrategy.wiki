@@ -12,4 +12,4 @@ Our hyperBrands are ::
 
 * **Settling Saturn**  ( [crubbleHub](https://github.com/crubble/crubbleHUB/wiki/Settling-Saturn) -- wikiHome -- Blog -- Facebook )
 
-* **Cathedrals Among The Stars**  ( crubbleHub -- wikiHome -- Blog -- Facebook )
+* **Cathedrals Among The Stars**  ( [crubbleHub](https://github.com/crubble/crubbleHUB/wiki/Cathedrals-Among-The-Stars) -- wikiHome -- Blog -- Facebook )
