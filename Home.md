@@ -1,8 +1,8 @@
 # Welcome to the crubbleHUB
 
-## Crubble World Wide is Growth Hacking in Seattle
+## Crubble World Wide is growthHacking in Seattle
 
-* **GrowthHacking in Seattle**  ( crubbleHub -- Wiki  )
+* **growthHacking in Seattle**  ( crubbleHub -- Wiki  )
 
 Our HyperBrands are ::
 
