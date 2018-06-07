@@ -1,4 +1,4 @@
-# crubbelHub page for the **Settling Saturn** hyperBrand
+# The **Settling Saturn** hyperBrand
 
 This brand will focus on telling the stories of the the 21st century settlement of the solar system that is now science not science fiction.
 
