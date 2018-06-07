@@ -8,7 +8,7 @@ Our hyperBrands are ::
 
 * **Healthy Northwest**  ( [crubbleHub](https://github.com/crubble/crubbleHUB/wiki/Healthy-Northwest) -- wikiHome -- Blog -- Facebook )
 
-* **The Lunar Initiatives**  ( [crubbleHub](https://github.com/crubble/crubbleHUB/wiki/The-Lunar-Initiatives) -- [wikiHome](https://github.com/crubble/LunarInitiatives/wiki) -- [Blog](https://lunarinitiatives.wordpress.com/the-lunar-initiatives/) -- [Facebook](https://www.facebook.com/HackTheMoon)-- [Twitter] )
+* **The Lunar Initiatives**  ( [crubbleHub](https://github.com/crubble/crubbleHUB/wiki/The-Lunar-Initiatives) -- [wikiHome](https://github.com/crubble/LunarInitiatives/wiki) -- [Blog](https://lunarinitiatives.wordpress.com/the-lunar-initiatives/) -- [Facebook](https://www.facebook.com/HackTheMoon)-- [Twitter](https://twitter.com/lunarinitiative) )
 
 * **Settling Saturn**  ( [crubbleHub](https://github.com/crubble/crubbleHUB/wiki/Settling-Saturn) -- wikiHome -- Blog -- Facebook )
 
