@@ -5,7 +5,7 @@
 This hyperBrand will focus on telling the stories of the the 21st century settlement of the solar system that is now science not science fiction.
 
 In the 21st century humanity will look for life and bring life to these destinations throughout the solar system.
-With the advent of Falcon Heavy and BFR all of these destination become accessible to both robotic and crewed exploration as quickly as the missions can be designed and funded. 
+With the advent of Falcon Heavy and BFR all of these destinations become accessible to both robotic and crewed exploration as quickly as the missions can be designed and funded. 
 
 * Earth    - EM L2     / Luna
 * Mars     - Ceres     / Mars
