@@ -19,6 +19,6 @@ When someone falls in love with a hyperBrand they will likely be attracted to it
 
 Proof that Healthy Northwest is a hyperBrand is that many people move to the NW because they have fallen in love with the hyperBrand and wish to dedicate the rest of their lives to it in many forms.
 
-The Healthy Northwest hyperBrand is a billion dollar brand that is sitting right in front of us, we would be fools not to explore it.
-
 The Healthy Northwest hyperBrand is all around us we just have to distill it out of the air like the breweries in Fremont.
+
+The Healthy Northwest hyperBrand is a billion dollar brand that is sitting right in front of us, it would be foolish not to explore it.
