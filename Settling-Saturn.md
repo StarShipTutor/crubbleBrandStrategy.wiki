@@ -1,6 +1,6 @@
-# The **Settling Saturn** hyperBrand
+# About The **Settling Saturn** and **Ocean Worlds** hyperBrands
 
-## Settling Saturn - Science not Science Fiction
+## Settling Saturn - Science not Fiction
 
 This hyperBrand will focus on telling the stories of the the 21st century settlement of the solar system that is now science not science fiction.
 
