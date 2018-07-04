@@ -10,7 +10,7 @@ Our hyperBrands are ::
 
 * **The Lunar Initiatives**  ( [crubbleHub](https://github.com/crubble/crubbleHUB/wiki/The-Lunar-Initiatives) - [wikiHome](https://github.com/crubble/LunarInitiatives/wiki) - [Clippings](https://github.com/crubble/LunarInitiatives/projects/1)  )
 
-* **Cathedrals Among The Stars**  ( [crubbleHub](https://github.com/crubble/crubbleHUB/wiki/Cathedrals-Among-The-Stars) - [wikiHome](https://github.com/crubble/Cats/wiki/Cathedrals-Among-The-Stars) - [Clippings](https://github.com/crubble/Cats/projects/1)  )
+* **Cathedrals Among The Stars**  ( [crubbleHub](https://github.com/crubble/crubbleHUB/wiki/Cathedrals-Among-The-Stars) - [wikiHome](https://github.com/crubble/Cats/wiki) - [Clippings](https://github.com/crubble/Cats/projects/1)  )
 
 * **Ocean Worlds**  ( [crubbleHub](https://github.com/crubble/crubbleHUB/wiki/Settling-Saturn) - [wikiHome](https://github.com/crubble/oceanWorlds/wiki) - [Clippings](https://github.com/crubble/oceanWorlds/projects/1) )
 
