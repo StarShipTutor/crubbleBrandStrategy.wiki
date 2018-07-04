@@ -1,4 +1,4 @@
-crubbleHub page for the **Cathedrals Among The Stars** hyperBrand
+## About the **Cathedrals Among The Stars** hyperBrand
 
 [Cathedrals Among The Stars](https://github.com/crubble/Cats/wiki) is about Human activities : exploration and habitation
 
