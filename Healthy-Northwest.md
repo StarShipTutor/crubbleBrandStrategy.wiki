@@ -4,7 +4,7 @@ hyperBrands are lifetime brands.
 
 A key feature of a hyperBrand is extreme customer lifetime value.
 
-Healthy Northwest 
+## Healthy Northwest 
 
 Creating a Healthy Northwest 
 to
