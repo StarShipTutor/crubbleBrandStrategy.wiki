@@ -4,7 +4,7 @@
 
 * **gitHubHub**  ( [crubbleHub]() - [wikiHome](https://github.com/crubble/gitHubHub/wiki) - [Clippings](https://github.com/crubble/gitHubHub/projects/1) )
 
-* **growthHacking in Seattle**  ( [crubbleHub](https://github.com/crubble/crubbleHUB/wiki/GrowthHacking-in-Seattle) - [wikiHome](https://github.com/crubble/growthHacking/wiki/growthHacking-in-Seattle) - [Clippings](https://github.com/crubble/growthHacking/projects/1)  )
+* **growthHacking in Seattle**  ( [crubbleHub](https://github.com/crubble/crubbleHUB/wiki/GrowthHacking-in-Seattle) - [wikiHome](https://github.com/crubble/growthHacking/wiki) - [Clippings](https://github.com/crubble/growthHacking/projects/1)  )
 
 Our hyperBrands are ::
 
