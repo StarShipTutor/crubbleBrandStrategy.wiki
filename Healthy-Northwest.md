@@ -1,6 +1,4 @@
-crubbleHub page for the Healthy Northwest hyperBrand.
-
-hyperBrands are lifetime brands.
+# About the **Healthy Northwest** hyperBrand.
 
 ## Healthy Northwest 
 
@@ -14,6 +12,7 @@ Be Healthy in the Northwest
 * Ecological Wellbeing 
 
 —
+hyperBrands are lifetime brands.
 
 A key feature of a hyperBrand is extreme customer lifetime value.
 
