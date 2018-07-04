@@ -8,10 +8,10 @@
 
 Our hyperBrands are ::
 
-* **Cathedrals Among The Stars**  ( [crubbleHub](https://github.com/crubble/crubbleHUB/wiki/Cathedrals-Among-The-Stars) - [wikiHome]() - [Clippings]()  )
+* **Cathedrals Among The Stars**  ( [crubbleHub](https://github.com/crubble/crubbleHUB/wiki/Cathedrals-Among-The-Stars) - wikiHome - Clippings  )
 
 * **The Lunar Initiatives**  ( [crubbleHub](https://github.com/crubble/crubbleHUB/wiki/The-Lunar-Initiatives) - [wikiHome](https://github.com/crubble/LunarInitiatives/wiki) - [Clippings]()  )
 
-* **Ocean Worlds**  ( [crubbleHub](https://github.com/crubble/crubbleHUB/wiki/Settling-Saturn) - [wikiHome]() - [Clippings]()  )
+* **Ocean Worlds**  ( [crubbleHub](https://github.com/crubble/crubbleHUB/wiki/Settling-Saturn) - wikiHome - Clippings)
 
-* **Healthy Northwest**  ( [crubbleHub](https://github.com/crubble/crubbleHUB/wiki/Healthy-Northwest) - [wikiHome]() - [Clippings]()  )
+* **Healthy Northwest**  ( [crubbleHub](https://github.com/crubble/crubbleHUB/wiki/Healthy-Northwest) - wikiHome - Clippings)
