@@ -6,11 +6,13 @@
 
 * **growthHacking in Seattle**  ( [crubbleHub](https://github.com/crubble/crubbleHUB/wiki/GrowthHacking-in-Seattle) - [wikiHome](https://github.com/crubble/growthHacking/wiki) - [Clippings](https://github.com/crubble/growthHacking/projects/1)  )
 
-Our hyperBrands are ::
+## hyperBrands
 
 A key feature of a hyperBrand is extreme customer lifetime value.
 
 When someone falls in love with a hyperBrand they will likely be attracted to it for life and be willing to engage in many products and activities associated with that brand.
+
+Our hyperBrands are : 
 
 * **The Lunar Initiatives**  ( [crubbleHub](https://github.com/crubble/crubbleHUB/wiki/The-Lunar-Initiatives) - [wikiHome](https://github.com/crubble/LunarInitiatives/wiki) - [Clippings](https://github.com/crubble/LunarInitiatives/projects/1)  )
 
