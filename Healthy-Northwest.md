@@ -10,10 +10,10 @@ Creating a Healthy Northwest
 to
 Be Healthy in the Northwest
 
-— Personal Wellbeing 
-— Social Wellbeing 
-— Economic Wellbeing 
-— Ecological Wellbeing 
+* Personal Wellbeing 
+* Social Wellbeing 
+* Economic Wellbeing 
+* Ecological Wellbeing 
 
 —
 
