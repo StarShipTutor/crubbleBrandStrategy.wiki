@@ -11,8 +11,7 @@ Be Healthy in the Northwest
 * Economic Wellbeing 
 * Ecological Wellbeing 
 
-—
-hyperBrands are lifetime brands.
+# hyperBrands are lifetime brands.
 
 A key feature of a hyperBrand is extreme customer lifetime value.
 
