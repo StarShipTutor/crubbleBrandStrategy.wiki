@@ -4,11 +4,11 @@
 
 * **gitHubHub**  ( [crubbleHub]() - [wikiHome](https://github.com/crubble/gitHubHub/wiki) - [Clippings](https://github.com/crubble/gitHubHub/projects/1) )
 
-* **growthHacking in Seattle**  ( [crubbleHub](https://github.com/crubble/crubbleHUB/wiki/GrowthHacking-in-Seattle) - [wikiHome](https://github.com/crubble/growthHacking/wiki) - [Clippings]()  )
+* **growthHacking in Seattle**  ( [crubbleHub](https://github.com/crubble/crubbleHUB/wiki/GrowthHacking-in-Seattle) - [wikiHome](https://github.com/crubble/growthHacking/wiki) - [Clippings](https://github.com/crubble/growthHacking/projects/1)  )
 
 Our hyperBrands are ::
 
-* **The Lunar Initiatives**  ( [crubbleHub](https://github.com/crubble/crubbleHUB/wiki/The-Lunar-Initiatives) - [wikiHome](https://github.com/crubble/LunarInitiatives/wiki) - [Clippings]()  )
+* **The Lunar Initiatives**  ( [crubbleHub](https://github.com/crubble/crubbleHUB/wiki/The-Lunar-Initiatives) - [wikiHome](https://github.com/crubble/LunarInitiatives/wiki) - [Clippings](https://github.com/crubble/growthHacking/projects/1)  )
 
 * **Cathedrals Among The Stars**  ( [crubbleHub](https://github.com/crubble/crubbleHUB/wiki/Cathedrals-Among-The-Stars) - wikiHome - Clippings  )
 
