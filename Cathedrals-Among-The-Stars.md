@@ -1,5 +1,9 @@
 crubbleHub page for the **Cathedrals Among The Stars** hyperBrand
 
+Cathedrals Among The Stars is about Human activities : exploration and habitation
+
+[Ocean Worlds](https://github.com/crubble/oceanWorlds/wiki) is about science and astrobiology
+
 # The **Settling Saturn** hyperBrand
 
 ## Settling Saturn - Science not Science Fiction
