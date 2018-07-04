@@ -9,6 +9,6 @@
 
 * [**The Lunar Initiatives**](https://github.com/crubble/crubbleHUB/wiki/The-Lunar-Initiatives)
 
-* [**Ocean Worlds - Settling Saturn**](https://github.com/crubble/crubbleHUB/wiki/Settling-Saturn)
+* [**Ocean Worlds**](https://github.com/crubble/crubbleHUB/wiki/Settling-Saturn)
 
 * [**Healthy Northwest**](https://github.com/crubble/crubbleHUB/wiki/Healthy-Northwest)
