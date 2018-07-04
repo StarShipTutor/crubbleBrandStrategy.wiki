@@ -1,4 +1,4 @@
-# About The **Settling Saturn** and **Ocean Worlds** hyperBrands
+## About The **Settling Saturn** & **Ocean Worlds** hyperBrands
 
 ## Settling Saturn - Science not Fiction
 
