@@ -8,7 +8,7 @@
 
 Our hyperBrands are ::
 
-* **The Lunar Initiatives**  ( [crubbleHub](https://github.com/crubble/crubbleHUB/wiki/The-Lunar-Initiatives) - [wikiHome](https://github.com/crubble/LunarInitiatives/wiki) - [Clippings](https://github.com/crubble/growthHacking/projects/1)  )
+* **The Lunar Initiatives**  ( [crubbleHub](https://github.com/crubble/crubbleHUB/wiki/The-Lunar-Initiatives) - [wikiHome](https://github.com/crubble/LunarInitiatives/wiki) - [Clippings](https://github.com/crubble/LunarInitiatives/projects/1)  )
 
 * **Cathedrals Among The Stars**  ( [crubbleHub](https://github.com/crubble/crubbleHUB/wiki/Cathedrals-Among-The-Stars) - wikiHome - Clippings  )
 
