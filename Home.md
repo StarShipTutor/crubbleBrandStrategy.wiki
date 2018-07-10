@@ -20,7 +20,7 @@ A [**hyperGrowth**](https://github.com/crubble/crubbleHUB/wiki/hyperGrowth) chan
 
 ## Crubble World Wide is [**growthHacking**](https://github.com/crubble/crubbleHUB/wiki/growthHacking) in Seattle
 
-* **[**growthHacking**](https://github.com/crubble/crubbleHUB/wiki/growthHacking) in Seattle**  ( [crubbleHub](https://github.com/crubble/crubbleHUB/wiki/GrowthHacking-in-Seattle) - [wikiHome](https://github.com/crubble/growthHacking/wiki) - [Clippings](https://github.com/crubble/growthHacking/projects/1)  )
+* **growthHacking** in Seattle**  ( [crubbleHub](https://github.com/crubble/crubbleHUB/wiki/GrowthHacking-in-Seattle) - [wikiHome](https://github.com/crubble/growthHacking/wiki) - [Clippings](https://github.com/crubble/growthHacking/projects/1)  )
 
 * **Healthy Northwest**  ( [crubbleHub](https://github.com/crubble/crubbleHUB/wiki/Healthy-Northwest) - wikiHome - Clippings )
 
