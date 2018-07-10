@@ -1,4 +1,4 @@
-# [**hyperBrand**](),  [**hyperGrowth**](https://github.com/crubble/crubbleHUB/wiki/hyperGrowth) &  [**viralPosts**](https://github.com/crubble/crubbleHUB/wiki/viralPosts)
+# [**hyperBrand**](https://github.com/crubble/crubbleHUB/wiki/hyperBrands),  [**hyperGrowth**](https://github.com/crubble/crubbleHUB/wiki/hyperGrowth) &  [**viralPosts**](https://github.com/crubble/crubbleHUB/wiki/viralPosts)
 
 A key feature of a [**hyperBrand**](https://github.com/crubble/crubbleHUB/wiki/hyperBrands) is extreme customer lifetime value.
 
