@@ -1,4 +1,4 @@
-# [**hyperBrand**](), hyperGrowth & viralPosts
+# [**hyperBrand**](),  [**hyperGrowth**]() &  [**viralPosts**]()
 
 A key feature of a [**hyperBrand**]() is extreme customer lifetime value.
 
