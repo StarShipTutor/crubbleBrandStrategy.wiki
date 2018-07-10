@@ -18,9 +18,9 @@ A [**hyperGrowth**](https://github.com/crubble/crubbleHUB/wiki/hyperGrowth) chan
 
 * **Ocean Worlds**  ( [crubbleHub](https://github.com/crubble/crubbleHUB/wiki/Ocean-Worlds) - [wikiHome](https://github.com/crubble/oceanWorlds/wiki) - [Clippings](https://github.com/crubble/oceanWorlds/projects/1) ) - ( Science )
 
-## Crubble World Wide is growthHacking in Seattle
+## Crubble World Wide is [**growthHacking**](https://github.com/crubble/crubbleHUB/wiki/growthHacking) in Seattle
 
-* **growthHacking in Seattle**  ( [crubbleHub](https://github.com/crubble/crubbleHUB/wiki/GrowthHacking-in-Seattle) - [wikiHome](https://github.com/crubble/growthHacking/wiki) - [Clippings](https://github.com/crubble/growthHacking/projects/1)  )
+* **[**growthHacking**](https://github.com/crubble/crubbleHUB/wiki/growthHacking) in Seattle**  ( [crubbleHub](https://github.com/crubble/crubbleHUB/wiki/GrowthHacking-in-Seattle) - [wikiHome](https://github.com/crubble/growthHacking/wiki) - [Clippings](https://github.com/crubble/growthHacking/projects/1)  )
 
 * **Healthy Northwest**  ( [crubbleHub](https://github.com/crubble/crubbleHUB/wiki/Healthy-Northwest) - wikiHome - Clippings )
 
