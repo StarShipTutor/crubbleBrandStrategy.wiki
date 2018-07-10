@@ -3,6 +3,7 @@
 * [**hyperBrand**](https://github.com/crubble/crubbleHUB/wiki/hyperBrands)
 * [**hyperGrowth**](https://github.com/crubble/crubbleHUB/wiki/hyperGrowth)
 * [**viralPosts**](https://github.com/crubble/crubbleHUB/wiki/viralPosts)
+* [**growthHacking**](https://github.com/crubble/crubbleHUB/wiki/growthHacking)
 
 ***
 * [**The Lunar Initiatives**](https://github.com/crubble/crubbleHUB/wiki/The-Lunar-Initiatives)
