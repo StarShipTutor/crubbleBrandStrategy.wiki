@@ -4,7 +4,9 @@ A key feature of a hyperBrand is extreme customer lifetime value.
 
 When someone falls in love with a hyperBrand they will be attracted to it for life and be willing to engage in many products and activities associated with that brand.
 
-The second key feature of a hyperBrand is the audience is findable and reachable through a low cost hyperGrowth channel. A hyperGrowth channel begins will a well branded and messaged set of three Profiles : Facebook Page, YouTube Channel and Twitter Feed. These three are then amplified by 10 or 20 secondary profiles that rebroadcast and cross link the the core content of relevant content delivered through focused action oriented posts.
+The second key feature of a hyperBrand is the audience is findable and reachable through a low cost hyperGrowth channel.
+
+A hyperGrowth channel begins will a well branded and messaged set of three Profiles : Facebook Page, YouTube Channel and Twitter Feed. These three are then amplified by 10 or 20 secondary profiles that rebroadcast and cross link the the core content of relevant content delivered through focused action oriented posts.
 
 ## Our hyperBrands are : 
 
