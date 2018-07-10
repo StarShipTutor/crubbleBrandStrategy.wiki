@@ -1,8 +1,8 @@
 ## [Crubble World Wide](https://github.com/crubble/crubbleHUB/wiki)
 
-[**hyperBrand**](https://github.com/crubble/crubbleHUB/wiki/hyperBrands)
-[**hyperGrowth**](https://github.com/crubble/crubbleHUB/wiki/hyperGrowth)
-[**viralPosts**](https://github.com/crubble/crubbleHUB/wiki/viralPosts)
+* [**hyperBrand**](https://github.com/crubble/crubbleHUB/wiki/hyperBrands)
+* [**hyperGrowth**](https://github.com/crubble/crubbleHUB/wiki/hyperGrowth)
+* [**viralPosts**](https://github.com/crubble/crubbleHUB/wiki/viralPosts)
 
 ***
 * [**The Lunar Initiatives**](https://github.com/crubble/crubbleHUB/wiki/The-Lunar-Initiatives)
