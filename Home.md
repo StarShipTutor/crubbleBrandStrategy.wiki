@@ -6,7 +6,7 @@ When someone falls in love with a hyperBrand they will be attracted to it for li
 
 The second key feature of a hyperBrand is that the audience is discoverable and reachable through a low cost hyperGrowth channel.
 
-A hyperGrowth channel begins will a well branded set of three Profiles : Facebook Page, YouTube Channel and Twitter Feed. These three are then amplified by 10 or 20 secondary profiles that rebroadcast and cross link the the core content of timely, relevant content delivered through focused, action oriented posts.
+A hyperGrowth channel begins as a well branded set of three Profiles : Facebook Page, YouTube Channel and Twitter Feed. These three are then amplified by 10 or 20 secondary profiles that rebroadcast and cross link the the core content of timely, relevant content delivered through focused, action oriented posts.
 
 ## Our hyperBrands are : 
 
