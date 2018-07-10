@@ -12,7 +12,7 @@ When someone falls in love with a hyperBrand they will be attracted to it for li
 
 * **Cathedrals Among The Stars**  ( [crubbleHub](https://github.com/crubble/crubbleHUB/wiki/Cathedrals-Among-The-Stars) - [wikiHome](https://github.com/crubble/Cats/wiki) - [Clippings](https://github.com/crubble/Cats/projects/1)  ) - ( Technology )
 
-* **Settling Saturn**  ( [crubbleHub](https://github.com/crubble/crubbleHUB/wiki/Settling-Saturn) - [wikiHome](https://github.com/crubble/Settling-Saturnwiki) - [Clippings](https://github.com/crubble/Settling-Saturn/projects/1) ) - ( Science )
+* **Settling Saturn**  ( [crubbleHub](https://github.com/crubble/crubbleHUB/wiki/Settling-Saturn) - [wikiHome](https://github.com/crubble/Settling-Saturnwiki) - [Clippings](https://github.com/crubble/Settling-Saturn/projects/1) ) - ( Social )
 
 * **Healthy Northwest**  ( [crubbleHub](https://github.com/crubble/crubbleHUB/wiki/Healthy-Northwest) - wikiHome - Clippings)
 
