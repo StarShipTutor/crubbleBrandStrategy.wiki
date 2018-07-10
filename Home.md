@@ -24,4 +24,4 @@ A [**hyperGrowth**](https://github.com/crubble/crubbleHUB/wiki/hyperGrowth) chan
 
 * **Healthy Northwest**  ( [crubbleHub](https://github.com/crubble/crubbleHUB/wiki/Healthy-Northwest) - wikiHome - Clippings )
 
-* **gitHubHub**  ( [crubbleHub]() - [wikiHome](https://github.com/crubble/gitHubHub/wiki) - [Clippings](https://github.com/crubble/gitHubHub/projects/1) )
+* **crubbleHubHub**  ( [crubbleHub]() - [wikiHome](https://github.com/crubble/gitHubHub/wiki/crubbleHubHub) - [Clippings](https://github.com/crubble/gitHubHub/projects/1) )
