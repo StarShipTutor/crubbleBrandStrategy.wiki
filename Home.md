@@ -8,7 +8,7 @@ The second key feature of a [**hyperBrand**](https://github.com/crubble/crubbleH
 
 A [**hyperGrowth**](https://github.com/crubble/crubbleHUB/wiki/hyperGrowth) channel begins as a well branded set of three Profiles : Facebook Page, YouTube Channel and Twitter Feed. These three are then amplified by 10 or 20 secondary profiles that rebroadcast and cross link the a core content of timely, relevant information delivered through focused, action oriented [**viralPosts**](https://github.com/crubble/crubbleHUB/wiki/viralPosts).
 
-## Our Space Exploration hyperBrands are : 
+## Our Space Exploration [**hyperBrand**](https://github.com/crubble/crubbleHUB/wiki/hyperBrands) are : 
 
 * **The Lunar Initiatives**  ( [crubbleHub](https://github.com/crubble/crubbleHUB/wiki/The-Lunar-Initiatives) - [wikiHome](https://github.com/crubble/LunarInitiatives/wiki) - [Clippings](https://github.com/crubble/LunarInitiatives/projects/1)  ) - ( News )
 
