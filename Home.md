@@ -1,12 +1,12 @@
-# [**hyperBrand**](),  [**hyperGrowth**]() &  [**viralPosts**]()
+# [**hyperBrand**](),  [**hyperGrowth**]() &  [**viralPosts**](https://github.com/crubble/crubbleHUB/wiki/viralPosts)
 
-A key feature of a [**hyperBrand**]() is extreme customer lifetime value.
+A key feature of a [**hyperBrand**](https://github.com/crubble/crubbleHUB/wiki/hyperBrands) is extreme customer lifetime value.
 
-When someone falls in love with a [**hyperBrand**]() they will be attracted to it for life and be willing to engage in many products and activities associated with that brand.
+When someone falls in love with a [**hyperBrand**](https://github.com/crubble/crubbleHUB/wiki/hyperBrands) they will be attracted to it for life and be willing to engage in many products and activities associated with that brand.
 
-The second key feature of a [**hyperBrand**]() is that the audience is discoverable and reachable through a low cost [**hyperGrowth**]() channel.
+The second key feature of a [**hyperBrand**](https://github.com/crubble/crubbleHUB/wiki/hyperBrands) is that the audience is discoverable and reachable through a low cost [**hyperGrowth**](https://github.com/crubble/crubbleHUB/wiki/hyperGrowth) channel.
 
-A [**hyperGrowth**]() channel begins as a well branded set of three Profiles : Facebook Page, YouTube Channel and Twitter Feed. These three are then amplified by 10 or 20 secondary profiles that rebroadcast and cross link the a core content of timely, relevant information delivered through focused, action oriented [**viralPosts**]().
+A [**hyperGrowth**]() channel begins as a well branded set of three Profiles : Facebook Page, YouTube Channel and Twitter Feed. These three are then amplified by 10 or 20 secondary profiles that rebroadcast and cross link the a core content of timely, relevant information delivered through focused, action oriented [**viralPosts**](https://github.com/crubble/crubbleHUB/wiki/viralPosts).
 
 ## Our Space Exploration Focused hyperBrands are : 
 
