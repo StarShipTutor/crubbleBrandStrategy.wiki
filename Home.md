@@ -8,7 +8,7 @@ When someone falls in love with a hyperBrand they will be attracted to it for li
 
 * **The Lunar Initiatives**  ( [crubbleHub](https://github.com/crubble/crubbleHUB/wiki/The-Lunar-Initiatives) - [wikiHome](https://github.com/crubble/LunarInitiatives/wiki) - [Clippings](https://github.com/crubble/LunarInitiatives/projects/1)  ) - ( News )
 
-* **Ocean Worlds**  ( [crubbleHub](https://github.com/crubble/crubbleHUB/wiki/Settling-Saturn) - [wikiHome](https://github.com/crubble/oceanWorlds/wiki) - [Clippings](https://github.com/crubble/oceanWorlds/projects/1) ) - ( Science )
+* **Ocean Worlds**  ( [crubbleHub](https://github.com/crubble/crubbleHUB/wiki/Ocean-World) - [wikiHome](https://github.com/crubble/oceanWorlds/wiki) - [Clippings](https://github.com/crubble/oceanWorlds/projects/1) ) - ( Science )
 
 * **Cathedrals Among The Stars**  ( [crubbleHub](https://github.com/crubble/crubbleHUB/wiki/Cathedrals-Among-The-Stars) - [wikiHome](https://github.com/crubble/Cats/wiki) - [Clippings](https://github.com/crubble/Cats/projects/1)  ) - ( Technology )
 
