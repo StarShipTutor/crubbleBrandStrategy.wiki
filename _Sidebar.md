@@ -5,7 +5,7 @@
 * [**viralPosts**](https://github.com/crubble/crubbleHUB/wiki/viralPosts)
 * [**growthHacking**](https://github.com/crubble/crubbleHUB/wiki/growthHacking)
 
-## Space hyperBrands
+## [**Space hyperBrands**](https://github.com/crubble/crubbleHUB/wiki/space-hyperBrands)
 
 * [**The Lunar Initiatives**](https://github.com/crubble/crubbleHUB/wiki/The-Lunar-Initiatives)
 * [**Settling Saturn**](https://github.com/crubble/crubbleHUB/wiki/Settling-Saturn)
