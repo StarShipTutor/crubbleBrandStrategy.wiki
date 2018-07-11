@@ -6,7 +6,7 @@ When someone falls in love with a [**hyperBrand**](https://github.com/crubble/cr
 
 The second key feature of a [**hyperBrand**](https://github.com/crubble/crubbleHUB/wiki/hyperBrands) is that the audience is discoverable and reachable through a low cost [**hyperGrowth**](https://github.com/crubble/crubbleHUB/wiki/hyperGrowth) channel.
 
-A [**hyperGrowth**](https://github.com/crubble/crubbleHUB/wiki/hyperGrowth) channel begins as a well branded set of three Profiles : Facebook Page, YouTube Channel and Twitter Feed. These three are then amplified by 10 or 20 secondary profiles that rebroadcast and cross link the a core content of timely, relevant information delivered through focused, action oriented [**viralPosts**](https://github.com/crubble/crubbleHUB/wiki/viralPosts).
+A [**hyperGrowth**](https://github.com/crubble/crubbleHUB/wiki/hyperGrowth) channel begins as a well branded set of three Profiles : Facebook Page, YouTube Channel and Twitter Feed. These three are then amplified by 10 to 20 secondary profiles that rebroadcast and cross link the a core content of timely, relevant information delivered through focused, action oriented [**viralPosts**](https://github.com/crubble/crubbleHUB/wiki/viralPosts).
 
 ## Our Space Exploration [**hyperBrands**](https://github.com/crubble/crubbleHUB/wiki/hyperBrands) are : 
 
