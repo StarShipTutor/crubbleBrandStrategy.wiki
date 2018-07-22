@@ -7,10 +7,10 @@
 
 ## [**Space hyperBrands**](https://github.com/crubble/crubbleHUB/wiki/space-hyperBrands)
 
-* [**The Lunar Initiatives**](https://github.com/crubble/crubbleHUB/wiki/The-Lunar-Initiatives)
 * [**Settling Saturn**](https://github.com/crubble/crubbleHUB/wiki/Settling-Saturn)
 * [**Cathedrals Among The Stars**](https://github.com/crubble/crubbleHUB/wiki/Cathedrals-Among-The-Stars)
 * [**Ocean Worlds**](https://github.com/crubble/crubbleHUB/wiki/Settling-Saturn)
+* [**The Lunar Initiatives**](https://github.com/crubble/crubbleHUB/wiki/The-Lunar-Initiatives)
 
 
 ***
